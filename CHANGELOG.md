@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.279.0](https://github.com/KweezyCode/metacubexd/compare/v1.278.1...v1.279.0) (2026-12-01)
+
+
+### Features
+
+* add sing-box StartedService grpc gateway ([7e3d7df](https://github.com/KweezyCode/metacubexd/commit/7e3d7dfdfd7e6a2e631d25d84188d23301174c45))
+
+
+### Bug Fixes
+
+* use github token in release workflow ([162ff70](https://github.com/KweezyCode/metacubexd/commit/162ff7055ec906d79f59757551e5def7678785ff))
+
 ## [1.278.1](https://github.com/MetaCubeX/metacubexd/compare/v1.278.0...v1.278.1) (2026-11-30)
 
 
