@@ -14,7 +14,8 @@
   "dependencies": {
     "@metacubexd/agent": "workspace:*",
     "h3": "catalog:",
-    "nitropack": "catalog:"
+    "nitropack": "catalog:",
+    "@metacubexd/sing-box-client": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "catalog:",
