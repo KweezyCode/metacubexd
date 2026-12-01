@@ -33,8 +33,8 @@ jobs:
           push: true
           platforms: linux/amd64,linux/arm64
           tags: |
-            ghcr.io/${{ github.repository_owner }}/metacubexd-server:latest
-            ghcr.io/${{ github.repository_owner }}/metacubexd-server:sha-${{ github.sha }}
+            ghcr.io/kweezycode/metacubexd-server:latest
+            ghcr.io/kweezycode/metacubexd-server:sha-${{ github.sha }}
 
   panel-image:
     name: Build panel image
@@ -55,5 +55,5 @@ jobs:
           push: true
           platforms: linux/amd64,linux/arm64
           tags: |
-            ghcr.io/${{ github.repository_owner }}/metacubexd:latest
-            ghcr.io/${{ github.repository_owner }}/metacubexd:sha-${{ github.sha }}
+            ghcr.io/kweezycode/metacubexd:latest
+            ghcr.io/kweezycode/metacubexd:sha-${{ github.sha }}
